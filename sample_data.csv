@@ -1,0 +1,9 @@
+Name,Age,Favorite_Color,Pet,Height_cm,Num_Toys,Likes_Ice_Cream
+Alice,5,Blue,Dog,110,12,Yes
+Bob,6,Red,Cat,115,8,Yes
+Charlie,5,Green,,108,15,Yes
+Diana,7,Blue,Fish,120,6,No
+Eve,6,Yellow,Dog,112,,Yes
+Frank,5,Red,Cat,109,10,Yes
+Grace,7,,Dog,118,9,No
+Henry,6,Blue,,114,11,Yes
